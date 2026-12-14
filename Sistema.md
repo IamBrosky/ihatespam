@@ -12,8 +12,6 @@ Cada dia ens arriba spam, SMS falsos i trucades sospitoses. Fan perdre temps i, 
 IHateSpam soluciona aquest problema. El sistema revisa els missatges i les trucades i diu si són segurs, si són spam o si poden ser una estafa. Ho fa amb un sistema que te incorporada una una intel·ligència artificial.
 
 ### Com funciona el sistema
-Canals de comunicació: són els correus, els SMS i les trucades. Estan fora del sistema i és d'on arriba la informació.
-
 Recepció de canals: Et connectes als canals i reps els correus, els SMS i les trucades.
 
 IA: analitza cada comunicació i decideix si és segura, spam o possible estafa.
